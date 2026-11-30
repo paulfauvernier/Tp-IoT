@@ -1,6 +1,6 @@
-/home/paul/github/campusiot/RIOT-wyres/tests/driver_sx127x/bin/wyres-base/core_lib/init.o: \
+/home/paul/github/Listener/bin/wyres-base/core_lib/init.o: \
  /home/paul/github/RIOT-OS/RIOT/core/lib/init.c \
- /home/paul/github/campusiot/RIOT-wyres/tests/driver_sx127x/bin/wyres-base/riotbuild/riotbuild.h \
+ /home/paul/github/Listener/bin/wyres-base/riotbuild/riotbuild.h \
  /usr/include/newlib/errno.h /usr/include/newlib/sys/errno.h \
  /usr/include/newlib/sys/reent.h /usr/include/newlib/_ansi.h \
  /usr/include/newlib/nano/newlib.h /usr/include/newlib/_newlib_version.h \
@@ -91,7 +91,7 @@
  /home/paul/github/RIOT-OS/RIOT/sys/include/test_utils/main_exit_cb.h \
  /home/paul/github/RIOT-OS/RIOT/sys/include/test_utils/print_stack_usage.h \
  /home/paul/github/RIOT-OS/RIOT/core/lib/include/debug.h
-/home/paul/github/campusiot/RIOT-wyres/tests/driver_sx127x/bin/wyres-base/riotbuild/riotbuild.h:
+/home/paul/github/Listener/bin/wyres-base/riotbuild/riotbuild.h:
 /usr/include/newlib/errno.h:
 /usr/include/newlib/sys/errno.h:
 /usr/include/newlib/sys/reent.h:

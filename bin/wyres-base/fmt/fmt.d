@@ -1,6 +1,6 @@
-/home/paul/github/campusiot/RIOT-wyres/tests/driver_sx127x/bin/wyres-base/fmt/fmt.o: \
+/home/paul/github/Listener/bin/wyres-base/fmt/fmt.o: \
  /home/paul/github/RIOT-OS/RIOT/sys/fmt/fmt.c \
- /home/paul/github/campusiot/RIOT-wyres/tests/driver_sx127x/bin/wyres-base/riotbuild/riotbuild.h \
+ /home/paul/github/Listener/bin/wyres-base/riotbuild/riotbuild.h \
  /home/paul/github/RIOT-OS/RIOT/core/lib/include/assert.h \
  /usr/lib/gcc/arm-none-eabi/13.2.1/include/stdint.h \
  /usr/lib/gcc/arm-none-eabi/13.2.1/include/stdbool.h \
@@ -27,7 +27,7 @@
  /home/paul/github/RIOT-OS/RIOT/sys/include/fmt.h \
  /usr/include/newlib/errno.h /usr/include/newlib/sys/errno.h \
  /home/paul/github/RIOT-OS/RIOT/core/lib/include/modules.h
-/home/paul/github/campusiot/RIOT-wyres/tests/driver_sx127x/bin/wyres-base/riotbuild/riotbuild.h:
+/home/paul/github/Listener/bin/wyres-base/riotbuild/riotbuild.h:
 /home/paul/github/RIOT-OS/RIOT/core/lib/include/assert.h:
 /usr/lib/gcc/arm-none-eabi/13.2.1/include/stdint.h:
 /usr/lib/gcc/arm-none-eabi/13.2.1/include/stdbool.h:

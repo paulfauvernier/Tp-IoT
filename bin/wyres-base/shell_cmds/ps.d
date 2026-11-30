@@ -1,6 +1,6 @@
-/home/paul/github/campusiot/RIOT-wyres/tests/driver_sx127x/bin/wyres-base/shell_cmds/ps.o: \
+/home/paul/github/Listener/bin/wyres-base/shell_cmds/ps.o: \
  /home/paul/github/RIOT-OS/RIOT/sys/shell/cmds/ps.c \
- /home/paul/github/campusiot/RIOT-wyres/tests/driver_sx127x/bin/wyres-base/riotbuild/riotbuild.h \
+ /home/paul/github/Listener/bin/wyres-base/riotbuild/riotbuild.h \
  /home/paul/github/RIOT-OS/RIOT/sys/include/ps.h \
  /home/paul/github/RIOT-OS/RIOT/sys/include/shell.h \
  /usr/lib/gcc/arm-none-eabi/13.2.1/include/stdint.h \
@@ -79,7 +79,7 @@
  /usr/include/newlib/sys/_types.h /usr/include/newlib/machine/_types.h \
  /usr/include/newlib/sys/lock.h /usr/include/newlib/sys/stdio.h \
  /usr/include/newlib/string.h /usr/include/newlib/sys/string.h
-/home/paul/github/campusiot/RIOT-wyres/tests/driver_sx127x/bin/wyres-base/riotbuild/riotbuild.h:
+/home/paul/github/Listener/bin/wyres-base/riotbuild/riotbuild.h:
 /home/paul/github/RIOT-OS/RIOT/sys/include/ps.h:
 /home/paul/github/RIOT-OS/RIOT/sys/include/shell.h:
 /usr/lib/gcc/arm-none-eabi/13.2.1/include/stdint.h:

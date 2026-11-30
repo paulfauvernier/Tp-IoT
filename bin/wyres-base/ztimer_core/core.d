@@ -1,6 +1,6 @@
-/home/paul/github/campusiot/RIOT-wyres/tests/driver_sx127x/bin/wyres-base/ztimer_core/core.o: \
+/home/paul/github/Listener/bin/wyres-base/ztimer_core/core.o: \
  /home/paul/github/RIOT-OS/RIOT/sys/ztimer/core.c \
- /home/paul/github/campusiot/RIOT-wyres/tests/driver_sx127x/bin/wyres-base/riotbuild/riotbuild.h \
+ /home/paul/github/Listener/bin/wyres-base/riotbuild/riotbuild.h \
  /home/paul/github/RIOT-OS/RIOT/core/lib/include/assert.h \
  /usr/lib/gcc/arm-none-eabi/13.2.1/include/stdint.h \
  /usr/include/newlib/inttypes.h /usr/include/newlib/nano/newlib.h \
@@ -79,7 +79,7 @@
  /usr/include/newlib/sys/_types.h /usr/include/newlib/machine/_types.h \
  /usr/include/newlib/sys/lock.h /usr/include/newlib/sys/stdio.h \
  /home/paul/github/RIOT-OS/RIOT/core/lib/include/debug.h
-/home/paul/github/campusiot/RIOT-wyres/tests/driver_sx127x/bin/wyres-base/riotbuild/riotbuild.h:
+/home/paul/github/Listener/bin/wyres-base/riotbuild/riotbuild.h:
 /home/paul/github/RIOT-OS/RIOT/core/lib/include/assert.h:
 /usr/lib/gcc/arm-none-eabi/13.2.1/include/stdint.h:
 /usr/include/newlib/inttypes.h:

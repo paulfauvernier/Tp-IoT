@@ -1,6 +1,6 @@
-/home/paul/github/campusiot/RIOT-wyres/tests/driver_sx127x/bin/wyres-base/shell_cmds/sys.o: \
+/home/paul/github/Listener/bin/wyres-base/shell_cmds/sys.o: \
  /home/paul/github/RIOT-OS/RIOT/sys/shell/cmds/sys.c \
- /home/paul/github/campusiot/RIOT-wyres/tests/driver_sx127x/bin/wyres-base/riotbuild/riotbuild.h \
+ /home/paul/github/Listener/bin/wyres-base/riotbuild/riotbuild.h \
  /home/paul/github/RIOT-OS/RIOT/core/include/stdio.h \
  /usr/include/newlib/stdio.h /usr/include/newlib/_ansi.h \
  /usr/include/newlib/nano/newlib.h /usr/include/newlib/_newlib_version.h \
@@ -79,7 +79,7 @@
  /home/paul/github/RIOT-OS/RIOT/core/lib/include/xfa.h \
  /home/paul/github/RIOT-OS/RIOT/sys/include/flash_utils.h \
  /usr/include/newlib/string.h /usr/include/newlib/sys/string.h
-/home/paul/github/campusiot/RIOT-wyres/tests/driver_sx127x/bin/wyres-base/riotbuild/riotbuild.h:
+/home/paul/github/Listener/bin/wyres-base/riotbuild/riotbuild.h:
 /home/paul/github/RIOT-OS/RIOT/core/include/stdio.h:
 /usr/include/newlib/stdio.h:
 /usr/include/newlib/_ansi.h:

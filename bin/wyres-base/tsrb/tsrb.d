@@ -1,6 +1,6 @@
-/home/paul/github/campusiot/RIOT-wyres/tests/driver_sx127x/bin/wyres-base/tsrb/tsrb.o: \
+/home/paul/github/Listener/bin/wyres-base/tsrb/tsrb.o: \
  /home/paul/github/RIOT-OS/RIOT/sys/tsrb/tsrb.c \
- /home/paul/github/campusiot/RIOT-wyres/tests/driver_sx127x/bin/wyres-base/riotbuild/riotbuild.h \
+ /home/paul/github/Listener/bin/wyres-base/riotbuild/riotbuild.h \
  /home/paul/github/RIOT-OS/RIOT/core/lib/include/irq.h \
  /usr/lib/gcc/arm-none-eabi/13.2.1/include/stdbool.h \
  /home/paul/github/RIOT-OS/RIOT/cpu/stm32/include/cpu_conf.h \
@@ -26,7 +26,7 @@
  /home/paul/github/RIOT-OS/RIOT/sys/include/debug_irq_disable.h \
  /home/paul/github/RIOT-OS/RIOT/sys/include/tsrb.h \
  /home/paul/github/RIOT-OS/RIOT/sys/include/turb.h
-/home/paul/github/campusiot/RIOT-wyres/tests/driver_sx127x/bin/wyres-base/riotbuild/riotbuild.h:
+/home/paul/github/Listener/bin/wyres-base/riotbuild/riotbuild.h:
 /home/paul/github/RIOT-OS/RIOT/core/lib/include/irq.h:
 /usr/lib/gcc/arm-none-eabi/13.2.1/include/stdbool.h:
 /home/paul/github/RIOT-OS/RIOT/cpu/stm32/include/cpu_conf.h:

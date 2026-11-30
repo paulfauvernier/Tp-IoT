@@ -1,6 +1,6 @@
-/home/paul/github/campusiot/RIOT-wyres/tests/driver_sx127x/bin/wyres-base/cpu/cpu_common.o: \
+/home/paul/github/Listener/bin/wyres-base/cpu/cpu_common.o: \
  /home/paul/github/RIOT-OS/RIOT/cpu/stm32/cpu_common.c \
- /home/paul/github/campusiot/RIOT-wyres/tests/driver_sx127x/bin/wyres-base/riotbuild/riotbuild.h \
+ /home/paul/github/Listener/bin/wyres-base/riotbuild/riotbuild.h \
  /home/paul/github/RIOT-OS/RIOT/cpu/stm32/include/periph/cpu_common.h \
  /usr/lib/gcc/arm-none-eabi/13.2.1/include/stdint.h \
  /home/paul/github/RIOT-OS/RIOT/cpu/stm32/include/cpu_conf.h \
@@ -75,7 +75,7 @@
  /usr/include/newlib/sys/reent.h /usr/include/newlib/_ansi.h \
  /usr/include/newlib/sys/_types.h /usr/include/newlib/machine/_types.h \
  /usr/include/newlib/sys/lock.h /usr/include/newlib/sys/stdio.h
-/home/paul/github/campusiot/RIOT-wyres/tests/driver_sx127x/bin/wyres-base/riotbuild/riotbuild.h:
+/home/paul/github/Listener/bin/wyres-base/riotbuild/riotbuild.h:
 /home/paul/github/RIOT-OS/RIOT/cpu/stm32/include/periph/cpu_common.h:
 /usr/lib/gcc/arm-none-eabi/13.2.1/include/stdint.h:
 /home/paul/github/RIOT-OS/RIOT/cpu/stm32/include/cpu_conf.h:

@@ -1,6 +1,6 @@
-/home/paul/github/campusiot/RIOT-wyres/tests/driver_sx127x/bin/wyres-base/core_lib/ringbuffer.o: \
+/home/paul/github/Listener/bin/wyres-base/core_lib/ringbuffer.o: \
  /home/paul/github/RIOT-OS/RIOT/core/lib/ringbuffer.c \
- /home/paul/github/campusiot/RIOT-wyres/tests/driver_sx127x/bin/wyres-base/riotbuild/riotbuild.h \
+ /home/paul/github/Listener/bin/wyres-base/riotbuild/riotbuild.h \
  /home/paul/github/RIOT-OS/RIOT/core/lib/include/ringbuffer.h \
  /home/paul/github/RIOT-OS/RIOT/core/lib/include/compiler_hints.h \
  /home/paul/github/RIOT-OS/RIOT/core/lib/include/assert.h \
@@ -15,7 +15,7 @@
  /usr/include/newlib/machine/_default_types.h \
  /usr/include/newlib/sys/_types.h /usr/include/newlib/machine/_types.h \
  /usr/include/newlib/sys/lock.h /usr/include/newlib/sys/string.h
-/home/paul/github/campusiot/RIOT-wyres/tests/driver_sx127x/bin/wyres-base/riotbuild/riotbuild.h:
+/home/paul/github/Listener/bin/wyres-base/riotbuild/riotbuild.h:
 /home/paul/github/RIOT-OS/RIOT/core/lib/include/ringbuffer.h:
 /home/paul/github/RIOT-OS/RIOT/core/lib/include/compiler_hints.h:
 /home/paul/github/RIOT-OS/RIOT/core/lib/include/assert.h:

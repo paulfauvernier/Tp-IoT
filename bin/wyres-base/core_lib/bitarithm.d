@@ -1,6 +1,6 @@
-/home/paul/github/campusiot/RIOT-wyres/tests/driver_sx127x/bin/wyres-base/core_lib/bitarithm.o: \
+/home/paul/github/Listener/bin/wyres-base/core_lib/bitarithm.o: \
  /home/paul/github/RIOT-OS/RIOT/core/lib/bitarithm.c \
- /home/paul/github/campusiot/RIOT-wyres/tests/driver_sx127x/bin/wyres-base/riotbuild/riotbuild.h \
+ /home/paul/github/Listener/bin/wyres-base/riotbuild/riotbuild.h \
  /home/paul/github/RIOT-OS/RIOT/core/include/stdio.h \
  /usr/include/newlib/stdio.h /usr/include/newlib/_ansi.h \
  /usr/include/newlib/nano/newlib.h /usr/include/newlib/_newlib_version.h \
@@ -27,7 +27,7 @@
  /home/paul/github/RIOT-OS/RIOT/build/pkg/cmsis/CMSIS/Core/Include/cmsis_gcc.h \
  /home/paul/github/RIOT-OS/RIOT/build/pkg/cmsis/CMSIS/Core/Include/mpu_armv7.h \
  /home/paul/github/RIOT-OS/RIOT/build/pkg/stm32cmsis/l1/Include/system_stm32l1xx.h
-/home/paul/github/campusiot/RIOT-wyres/tests/driver_sx127x/bin/wyres-base/riotbuild/riotbuild.h:
+/home/paul/github/Listener/bin/wyres-base/riotbuild/riotbuild.h:
 /home/paul/github/RIOT-OS/RIOT/core/include/stdio.h:
 /usr/include/newlib/stdio.h:
 /usr/include/newlib/_ansi.h:

@@ -1,6 +1,6 @@
-/home/paul/github/campusiot/RIOT-wyres/tests/driver_sx127x/bin/wyres-base/ztimer_core/init.o: \
+/home/paul/github/Listener/bin/wyres-base/ztimer_core/init.o: \
  /home/paul/github/RIOT-OS/RIOT/sys/ztimer/init.c \
- /home/paul/github/campusiot/RIOT-wyres/tests/driver_sx127x/bin/wyres-base/riotbuild/riotbuild.h \
+ /home/paul/github/Listener/bin/wyres-base/riotbuild/riotbuild.h \
  /home/paul/github/RIOT-OS/RIOT/core/lib/include/kernel_defines.h \
  /home/paul/github/RIOT-OS/RIOT/core/lib/include/modules.h \
  /home/paul/github/RIOT-OS/RIOT/core/lib/include/riot_version.h \
@@ -94,7 +94,7 @@
  /usr/include/newlib/sys/reent.h /usr/include/newlib/_ansi.h \
  /usr/include/newlib/sys/_types.h /usr/include/newlib/machine/_types.h \
  /usr/include/newlib/sys/lock.h /usr/include/newlib/sys/stdio.h
-/home/paul/github/campusiot/RIOT-wyres/tests/driver_sx127x/bin/wyres-base/riotbuild/riotbuild.h:
+/home/paul/github/Listener/bin/wyres-base/riotbuild/riotbuild.h:
 /home/paul/github/RIOT-OS/RIOT/core/lib/include/kernel_defines.h:
 /home/paul/github/RIOT-OS/RIOT/core/lib/include/modules.h:
 /home/paul/github/RIOT-OS/RIOT/core/lib/include/riot_version.h:

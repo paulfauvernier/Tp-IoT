@@ -1,6 +1,6 @@
-/home/paul/github/campusiot/RIOT-wyres/tests/driver_sx127x/bin/wyres-base/periph_common/gpio.o: \
+/home/paul/github/Listener/bin/wyres-base/periph_common/gpio.o: \
  /home/paul/github/RIOT-OS/RIOT/drivers/periph_common/gpio.c \
- /home/paul/github/campusiot/RIOT-wyres/tests/driver_sx127x/bin/wyres-base/riotbuild/riotbuild.h \
+ /home/paul/github/Listener/bin/wyres-base/riotbuild/riotbuild.h \
  /home/paul/github/RIOT-OS/RIOT/drivers/include/periph/gpio.h \
  /usr/lib/gcc/arm-none-eabi/13.2.1/include/limits.h \
  /usr/lib/gcc/arm-none-eabi/13.2.1/include/stdbool.h \
@@ -68,7 +68,7 @@
  /home/paul/github/RIOT-OS/RIOT/cpu/stm32/include/clk/clk_conf.h \
  /home/paul/github/RIOT-OS/RIOT/cpu/stm32/include/clk/l0l1/cfg_clock_default.h \
  /home/paul/github/RIOT-OS/RIOT/cpu/stm32/include/clk/cfg_clock_common_lx_u5_wx.h
-/home/paul/github/campusiot/RIOT-wyres/tests/driver_sx127x/bin/wyres-base/riotbuild/riotbuild.h:
+/home/paul/github/Listener/bin/wyres-base/riotbuild/riotbuild.h:
 /home/paul/github/RIOT-OS/RIOT/drivers/include/periph/gpio.h:
 /usr/lib/gcc/arm-none-eabi/13.2.1/include/limits.h:
 /usr/lib/gcc/arm-none-eabi/13.2.1/include/stdbool.h:

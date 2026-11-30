@@ -1,6 +1,6 @@
-/home/paul/github/campusiot/RIOT-wyres/tests/driver_sx127x/bin/wyres-base/isrpipe/isrpipe.o: \
+/home/paul/github/Listener/bin/wyres-base/isrpipe/isrpipe.o: \
  /home/paul/github/RIOT-OS/RIOT/sys/isrpipe/isrpipe.c \
- /home/paul/github/campusiot/RIOT-wyres/tests/driver_sx127x/bin/wyres-base/riotbuild/riotbuild.h \
+ /home/paul/github/Listener/bin/wyres-base/riotbuild/riotbuild.h \
  /home/paul/github/RIOT-OS/RIOT/sys/include/isrpipe.h \
  /usr/lib/gcc/arm-none-eabi/13.2.1/include/stdint.h \
  /home/paul/github/RIOT-OS/RIOT/core/include/mutex.h \
@@ -42,7 +42,7 @@
  /home/paul/github/RIOT-OS/RIOT/core/lib/include/irq.h \
  /home/paul/github/RIOT-OS/RIOT/cpu/cortexm_common/include/irq_arch.h \
  /home/paul/github/RIOT-OS/RIOT/sys/include/debug_irq_disable.h
-/home/paul/github/campusiot/RIOT-wyres/tests/driver_sx127x/bin/wyres-base/riotbuild/riotbuild.h:
+/home/paul/github/Listener/bin/wyres-base/riotbuild/riotbuild.h:
 /home/paul/github/RIOT-OS/RIOT/sys/include/isrpipe.h:
 /usr/lib/gcc/arm-none-eabi/13.2.1/include/stdint.h:
 /home/paul/github/RIOT-OS/RIOT/core/include/mutex.h:

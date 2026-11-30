@@ -27,7 +27,7 @@
 #define SYSTEM_STM32L1XX_H 1
 #define CPU_MODEL_STM32L151CC 1
 #define CPU_CORE_CORTEX_M3 1
-#define RIOT_APPLICATION "test-driver-sx127x"
+#define RIOT_APPLICATION "listener"
 #define BOARD_WYRES_BASE "wyres-base"
 #define RIOT_BOARD BOARD_WYRES_BASE
 #define CPU_STM32 "stm32"

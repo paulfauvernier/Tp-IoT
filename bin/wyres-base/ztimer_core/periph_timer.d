@@ -1,6 +1,6 @@
-/home/paul/github/campusiot/RIOT-wyres/tests/driver_sx127x/bin/wyres-base/ztimer_core/periph_timer.o: \
+/home/paul/github/Listener/bin/wyres-base/ztimer_core/periph_timer.o: \
  /home/paul/github/RIOT-OS/RIOT/sys/ztimer/periph_timer.c \
- /home/paul/github/campusiot/RIOT-wyres/tests/driver_sx127x/bin/wyres-base/riotbuild/riotbuild.h \
+ /home/paul/github/Listener/bin/wyres-base/riotbuild/riotbuild.h \
  /home/paul/github/RIOT-OS/RIOT/core/lib/include/assert.h \
  /usr/lib/gcc/arm-none-eabi/13.2.1/include/stdint.h \
  /home/paul/github/RIOT-OS/RIOT/core/lib/include/compiler_hints.h \
@@ -75,7 +75,7 @@
  /home/paul/github/RIOT-OS/RIOT/cpu/stm32/include/clk/clk_conf.h \
  /home/paul/github/RIOT-OS/RIOT/cpu/stm32/include/clk/l0l1/cfg_clock_default.h \
  /home/paul/github/RIOT-OS/RIOT/cpu/stm32/include/clk/cfg_clock_common_lx_u5_wx.h
-/home/paul/github/campusiot/RIOT-wyres/tests/driver_sx127x/bin/wyres-base/riotbuild/riotbuild.h:
+/home/paul/github/Listener/bin/wyres-base/riotbuild/riotbuild.h:
 /home/paul/github/RIOT-OS/RIOT/core/lib/include/assert.h:
 /usr/lib/gcc/arm-none-eabi/13.2.1/include/stdint.h:
 /home/paul/github/RIOT-OS/RIOT/core/lib/include/compiler_hints.h:

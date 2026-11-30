@@ -1,6 +1,6 @@
-/home/paul/github/campusiot/RIOT-wyres/tests/driver_sx127x/bin/wyres-base/cpu/cpu_init.o: \
+/home/paul/github/Listener/bin/wyres-base/cpu/cpu_init.o: \
  /home/paul/github/RIOT-OS/RIOT/cpu/stm32/cpu_init.c \
- /home/paul/github/campusiot/RIOT-wyres/tests/driver_sx127x/bin/wyres-base/riotbuild/riotbuild.h \
+ /home/paul/github/Listener/bin/wyres-base/riotbuild/riotbuild.h \
  /home/paul/github/RIOT-OS/RIOT/cpu/cortexm_common/include/cpu.h \
  /home/paul/github/RIOT-OS/RIOT/core/lib/include/irq.h \
  /usr/lib/gcc/arm-none-eabi/13.2.1/include/stdbool.h \
@@ -88,7 +88,7 @@
  /home/paul/github/campusiot/RIOT-wyres/boards/wyres-base/include/board.h \
  /home/paul/github/campusiot/RIOT-wyres/boards/wyres-base/include/periph_conf.h \
  /home/paul/github/RIOT-OS/RIOT/sys/include/pm_layered.h
-/home/paul/github/campusiot/RIOT-wyres/tests/driver_sx127x/bin/wyres-base/riotbuild/riotbuild.h:
+/home/paul/github/Listener/bin/wyres-base/riotbuild/riotbuild.h:
 /home/paul/github/RIOT-OS/RIOT/cpu/cortexm_common/include/cpu.h:
 /home/paul/github/RIOT-OS/RIOT/core/lib/include/irq.h:
 /usr/lib/gcc/arm-none-eabi/13.2.1/include/stdbool.h:

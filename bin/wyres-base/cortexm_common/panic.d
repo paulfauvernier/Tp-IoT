@@ -1,6 +1,6 @@
-/home/paul/github/campusiot/RIOT-wyres/tests/driver_sx127x/bin/wyres-base/cortexm_common/panic.o: \
+/home/paul/github/Listener/bin/wyres-base/cortexm_common/panic.o: \
  /home/paul/github/RIOT-OS/RIOT/cpu/cortexm_common/panic.c \
- /home/paul/github/campusiot/RIOT-wyres/tests/driver_sx127x/bin/wyres-base/riotbuild/riotbuild.h \
+ /home/paul/github/Listener/bin/wyres-base/riotbuild/riotbuild.h \
  /home/paul/github/RIOT-OS/RIOT/core/include/stdio.h \
  /usr/include/newlib/stdio.h /usr/include/newlib/_ansi.h \
  /usr/include/newlib/nano/newlib.h /usr/include/newlib/_newlib_version.h \
@@ -45,7 +45,7 @@
  /home/paul/github/RIOT-OS/RIOT/core/include/msg.h \
  /home/paul/github/RIOT-OS/RIOT/core/lib/include/thread_config.h \
  /home/paul/github/RIOT-OS/RIOT/cpu/cortexm_common/include/thread_arch.h
-/home/paul/github/campusiot/RIOT-wyres/tests/driver_sx127x/bin/wyres-base/riotbuild/riotbuild.h:
+/home/paul/github/Listener/bin/wyres-base/riotbuild/riotbuild.h:
 /home/paul/github/RIOT-OS/RIOT/core/include/stdio.h:
 /usr/include/newlib/stdio.h:
 /usr/include/newlib/_ansi.h:

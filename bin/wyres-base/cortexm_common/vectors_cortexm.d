@@ -1,6 +1,6 @@
-/home/paul/github/campusiot/RIOT-wyres/tests/driver_sx127x/bin/wyres-base/cortexm_common/vectors_cortexm.o: \
+/home/paul/github/Listener/bin/wyres-base/cortexm_common/vectors_cortexm.o: \
  /home/paul/github/RIOT-OS/RIOT/cpu/cortexm_common/vectors_cortexm.c \
- /home/paul/github/campusiot/RIOT-wyres/tests/driver_sx127x/bin/wyres-base/riotbuild/riotbuild.h \
+ /home/paul/github/Listener/bin/wyres-base/riotbuild/riotbuild.h \
  /usr/lib/gcc/arm-none-eabi/13.2.1/include/stdint.h \
  /home/paul/github/RIOT-OS/RIOT/core/include/stdio.h \
  /usr/include/newlib/stdio.h /usr/include/newlib/_ansi.h \
@@ -81,7 +81,7 @@
  /home/paul/github/RIOT-OS/RIOT/cpu/cortexm_common/include/mpu.h \
  /home/paul/github/RIOT-OS/RIOT/core/lib/include/panic.h \
  /home/paul/github/RIOT-OS/RIOT/cpu/cortexm_common/include/vectors_cortexm.h
-/home/paul/github/campusiot/RIOT-wyres/tests/driver_sx127x/bin/wyres-base/riotbuild/riotbuild.h:
+/home/paul/github/Listener/bin/wyres-base/riotbuild/riotbuild.h:
 /usr/lib/gcc/arm-none-eabi/13.2.1/include/stdint.h:
 /home/paul/github/RIOT-OS/RIOT/core/include/stdio.h:
 /usr/include/newlib/stdio.h:

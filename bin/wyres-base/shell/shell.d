@@ -1,6 +1,6 @@
-/home/paul/github/campusiot/RIOT-wyres/tests/driver_sx127x/bin/wyres-base/shell/shell.o: \
+/home/paul/github/Listener/bin/wyres-base/shell/shell.o: \
  /home/paul/github/RIOT-OS/RIOT/sys/shell/shell.c \
- /home/paul/github/campusiot/RIOT-wyres/tests/driver_sx127x/bin/wyres-base/riotbuild/riotbuild.h \
+ /home/paul/github/Listener/bin/wyres-base/riotbuild/riotbuild.h \
  /usr/include/newlib/string.h /usr/include/newlib/_ansi.h \
  /usr/include/newlib/nano/newlib.h /usr/include/newlib/_newlib_version.h \
  /usr/include/newlib/sys/config.h /usr/include/newlib/machine/ieeefp.h \
@@ -84,7 +84,7 @@
  /home/paul/github/RIOT-OS/RIOT/cpu/cortexm_common/include/architecture_arch.h \
  /home/paul/github/RIOT-OS/RIOT/sys/include/flash_utils.h \
  /home/paul/github/RIOT-OS/RIOT/sys/include/shell_lock.h
-/home/paul/github/campusiot/RIOT-wyres/tests/driver_sx127x/bin/wyres-base/riotbuild/riotbuild.h:
+/home/paul/github/Listener/bin/wyres-base/riotbuild/riotbuild.h:
 /usr/include/newlib/string.h:
 /usr/include/newlib/_ansi.h:
 /usr/include/newlib/nano/newlib.h:

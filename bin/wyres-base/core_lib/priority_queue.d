@@ -1,6 +1,6 @@
-/home/paul/github/campusiot/RIOT-wyres/tests/driver_sx127x/bin/wyres-base/core_lib/priority_queue.o: \
+/home/paul/github/Listener/bin/wyres-base/core_lib/priority_queue.o: \
  /home/paul/github/RIOT-OS/RIOT/core/lib/priority_queue.c \
- /home/paul/github/campusiot/RIOT-wyres/tests/driver_sx127x/bin/wyres-base/riotbuild/riotbuild.h \
+ /home/paul/github/Listener/bin/wyres-base/riotbuild/riotbuild.h \
  /usr/include/newlib/inttypes.h /usr/include/newlib/nano/newlib.h \
  /usr/include/newlib/_newlib_version.h /usr/include/newlib/sys/config.h \
  /usr/include/newlib/machine/ieeefp.h /usr/include/newlib/sys/features.h \
@@ -42,7 +42,7 @@
  /home/paul/github/RIOT-OS/RIOT/build/pkg/cmsis/CMSIS/Core/Include/mpu_armv7.h \
  /home/paul/github/RIOT-OS/RIOT/build/pkg/stm32cmsis/l1/Include/system_stm32l1xx.h \
  /home/paul/github/RIOT-OS/RIOT/cpu/cortexm_common/include/thread_arch.h
-/home/paul/github/campusiot/RIOT-wyres/tests/driver_sx127x/bin/wyres-base/riotbuild/riotbuild.h:
+/home/paul/github/Listener/bin/wyres-base/riotbuild/riotbuild.h:
 /usr/include/newlib/inttypes.h:
 /usr/include/newlib/nano/newlib.h:
 /usr/include/newlib/_newlib_version.h:

@@ -1,6 +1,6 @@
-/home/paul/github/campusiot/RIOT-wyres/tests/driver_sx127x/bin/wyres-base/ztimer_core/convert.o: \
+/home/paul/github/Listener/bin/wyres-base/ztimer_core/convert.o: \
  /home/paul/github/RIOT-OS/RIOT/sys/ztimer/convert.c \
- /home/paul/github/campusiot/RIOT-wyres/tests/driver_sx127x/bin/wyres-base/riotbuild/riotbuild.h \
+ /home/paul/github/Listener/bin/wyres-base/riotbuild/riotbuild.h \
  /home/paul/github/RIOT-OS/RIOT/core/include/stdio.h \
  /usr/include/newlib/stdio.h /usr/include/newlib/_ansi.h \
  /usr/include/newlib/nano/newlib.h /usr/include/newlib/_newlib_version.h \
@@ -50,7 +50,7 @@
  /home/paul/github/RIOT-OS/RIOT/cpu/cortexm_common/include/thread_arch.h \
  /home/paul/github/RIOT-OS/RIOT/core/lib/include/rmutex.h \
  /home/paul/github/RIOT-OS/RIOT/core/lib/include/debug.h
-/home/paul/github/campusiot/RIOT-wyres/tests/driver_sx127x/bin/wyres-base/riotbuild/riotbuild.h:
+/home/paul/github/Listener/bin/wyres-base/riotbuild/riotbuild.h:
 /home/paul/github/RIOT-OS/RIOT/core/include/stdio.h:
 /usr/include/newlib/stdio.h:
 /usr/include/newlib/_ansi.h:

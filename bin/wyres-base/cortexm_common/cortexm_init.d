@@ -1,6 +1,6 @@
-/home/paul/github/campusiot/RIOT-wyres/tests/driver_sx127x/bin/wyres-base/cortexm_common/cortexm_init.o: \
+/home/paul/github/Listener/bin/wyres-base/cortexm_common/cortexm_init.o: \
  /home/paul/github/RIOT-OS/RIOT/cpu/cortexm_common/cortexm_init.c \
- /home/paul/github/campusiot/RIOT-wyres/tests/driver_sx127x/bin/wyres-base/riotbuild/riotbuild.h \
+ /home/paul/github/Listener/bin/wyres-base/riotbuild/riotbuild.h \
  /home/paul/github/RIOT-OS/RIOT/cpu/cortexm_common/include/cpu.h \
  /home/paul/github/RIOT-OS/RIOT/core/lib/include/irq.h \
  /usr/lib/gcc/arm-none-eabi/13.2.1/include/stdbool.h \
@@ -37,7 +37,7 @@
  /home/paul/github/RIOT-OS/RIOT/core/include/msg.h \
  /home/paul/github/RIOT-OS/RIOT/core/lib/include/thread_config.h \
  /home/paul/github/RIOT-OS/RIOT/cpu/cortexm_common/include/thread_arch.h
-/home/paul/github/campusiot/RIOT-wyres/tests/driver_sx127x/bin/wyres-base/riotbuild/riotbuild.h:
+/home/paul/github/Listener/bin/wyres-base/riotbuild/riotbuild.h:
 /home/paul/github/RIOT-OS/RIOT/cpu/cortexm_common/include/cpu.h:
 /home/paul/github/RIOT-OS/RIOT/core/lib/include/irq.h:
 /usr/lib/gcc/arm-none-eabi/13.2.1/include/stdbool.h:

@@ -1,6 +1,6 @@
-/home/paul/github/campusiot/RIOT-wyres/tests/driver_sx127x/bin/wyres-base/periph_common/spi.o: \
+/home/paul/github/Listener/bin/wyres-base/periph_common/spi.o: \
  /home/paul/github/RIOT-OS/RIOT/drivers/periph_common/spi.c \
- /home/paul/github/campusiot/RIOT-wyres/tests/driver_sx127x/bin/wyres-base/riotbuild/riotbuild.h \
+ /home/paul/github/Listener/bin/wyres-base/riotbuild/riotbuild.h \
  /usr/lib/gcc/arm-none-eabi/13.2.1/include/stddef.h \
  /home/paul/github/campusiot/RIOT-wyres/boards/wyres-base/include/board.h \
  /usr/lib/gcc/arm-none-eabi/13.2.1/include/stdint.h \
@@ -78,7 +78,7 @@
  /usr/include/newlib/sys/lock.h \
  /home/paul/github/campusiot/RIOT-wyres/boards/wyres-base/include/periph_conf.h \
  /home/paul/github/RIOT-OS/RIOT/drivers/include/periph/gpio.h
-/home/paul/github/campusiot/RIOT-wyres/tests/driver_sx127x/bin/wyres-base/riotbuild/riotbuild.h:
+/home/paul/github/Listener/bin/wyres-base/riotbuild/riotbuild.h:
 /usr/lib/gcc/arm-none-eabi/13.2.1/include/stddef.h:
 /home/paul/github/campusiot/RIOT-wyres/boards/wyres-base/include/board.h:
 /usr/lib/gcc/arm-none-eabi/13.2.1/include/stdint.h:

@@ -1,6 +1,6 @@
-/home/paul/github/campusiot/RIOT-wyres/tests/driver_sx127x/bin/wyres-base/auto_init/auto_init.o: \
+/home/paul/github/Listener/bin/wyres-base/auto_init/auto_init.o: \
  /home/paul/github/RIOT-OS/RIOT/sys/auto_init/auto_init.c \
- /home/paul/github/campusiot/RIOT-wyres/tests/driver_sx127x/bin/wyres-base/riotbuild/riotbuild.h \
+ /home/paul/github/Listener/bin/wyres-base/riotbuild/riotbuild.h \
  /usr/lib/gcc/arm-none-eabi/13.2.1/include/stdint.h \
  /home/paul/github/RIOT-OS/RIOT/core/include/stdio.h \
  /usr/include/newlib/stdio.h /usr/include/newlib/_ansi.h \
@@ -29,7 +29,7 @@
  /home/paul/github/RIOT-OS/RIOT/sys/include/auto_init_utils.h \
  /home/paul/github/RIOT-OS/RIOT/core/lib/include/xfa.h \
  /home/paul/github/RIOT-OS/RIOT/core/lib/include/macros/xtstr.h \
- /home/paul/github/campusiot/RIOT-wyres/tests/driver_sx127x/bin/wyres-base/preprocessor/preprocessor_successor.h \
+ /home/paul/github/Listener/bin/wyres-base/preprocessor/preprocessor_successor.h \
  /home/paul/github/RIOT-OS/RIOT/sys/auto_init/include/auto_init_priorities.h \
  /home/paul/github/RIOT-OS/RIOT/core/lib/include/debug.h \
  /home/paul/github/RIOT-OS/RIOT/core/include/thread.h \
@@ -48,7 +48,7 @@
  /home/paul/github/RIOT-OS/RIOT/build/pkg/cmsis/CMSIS/Core/Include/mpu_armv7.h \
  /home/paul/github/RIOT-OS/RIOT/build/pkg/stm32cmsis/l1/Include/system_stm32l1xx.h \
  /home/paul/github/RIOT-OS/RIOT/cpu/cortexm_common/include/thread_arch.h
-/home/paul/github/campusiot/RIOT-wyres/tests/driver_sx127x/bin/wyres-base/riotbuild/riotbuild.h:
+/home/paul/github/Listener/bin/wyres-base/riotbuild/riotbuild.h:
 /usr/lib/gcc/arm-none-eabi/13.2.1/include/stdint.h:
 /home/paul/github/RIOT-OS/RIOT/core/include/stdio.h:
 /usr/include/newlib/stdio.h:
@@ -84,7 +84,7 @@
 /home/paul/github/RIOT-OS/RIOT/sys/include/auto_init_utils.h:
 /home/paul/github/RIOT-OS/RIOT/core/lib/include/xfa.h:
 /home/paul/github/RIOT-OS/RIOT/core/lib/include/macros/xtstr.h:
-/home/paul/github/campusiot/RIOT-wyres/tests/driver_sx127x/bin/wyres-base/preprocessor/preprocessor_successor.h:
+/home/paul/github/Listener/bin/wyres-base/preprocessor/preprocessor_successor.h:
 /home/paul/github/RIOT-OS/RIOT/sys/auto_init/include/auto_init_priorities.h:
 /home/paul/github/RIOT-OS/RIOT/core/lib/include/debug.h:
 /home/paul/github/RIOT-OS/RIOT/core/include/thread.h:

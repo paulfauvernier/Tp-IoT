@@ -1,6 +1,6 @@
-/home/paul/github/campusiot/RIOT-wyres/tests/driver_sx127x/bin/wyres-base/ztimer_core/periodic.o: \
+/home/paul/github/Listener/bin/wyres-base/ztimer_core/periodic.o: \
  /home/paul/github/RIOT-OS/RIOT/sys/ztimer/periodic.c \
- /home/paul/github/campusiot/RIOT-wyres/tests/driver_sx127x/bin/wyres-base/riotbuild/riotbuild.h \
+ /home/paul/github/Listener/bin/wyres-base/riotbuild/riotbuild.h \
  /usr/include/newlib/errno.h /usr/include/newlib/sys/errno.h \
  /usr/include/newlib/sys/reent.h /usr/include/newlib/_ansi.h \
  /usr/include/newlib/nano/newlib.h /usr/include/newlib/_newlib_version.h \
@@ -51,7 +51,7 @@
  /home/paul/github/RIOT-OS/RIOT/cpu/cortexm_common/include/thread_arch.h \
  /home/paul/github/RIOT-OS/RIOT/core/lib/include/rmutex.h \
  /home/paul/github/RIOT-OS/RIOT/sys/include/ztimer/periodic.h
-/home/paul/github/campusiot/RIOT-wyres/tests/driver_sx127x/bin/wyres-base/riotbuild/riotbuild.h:
+/home/paul/github/Listener/bin/wyres-base/riotbuild/riotbuild.h:
 /usr/include/newlib/errno.h:
 /usr/include/newlib/sys/errno.h:
 /usr/include/newlib/sys/reent.h:

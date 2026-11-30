@@ -1,6 +1,6 @@
-/home/paul/github/campusiot/RIOT-wyres/tests/driver_sx127x/bin/wyres-base/periph_common/init_buttons.o: \
+/home/paul/github/Listener/bin/wyres-base/periph_common/init_buttons.o: \
  /home/paul/github/RIOT-OS/RIOT/drivers/periph_common/init_buttons.c \
- /home/paul/github/campusiot/RIOT-wyres/tests/driver_sx127x/bin/wyres-base/riotbuild/riotbuild.h \
+ /home/paul/github/Listener/bin/wyres-base/riotbuild/riotbuild.h \
  /home/paul/github/campusiot/RIOT-wyres/boards/wyres-base/include/board.h \
  /usr/lib/gcc/arm-none-eabi/13.2.1/include/stdint.h \
  /home/paul/github/RIOT-OS/RIOT/cpu/cortexm_common/include/cpu.h \
@@ -70,7 +70,7 @@
  /home/paul/github/RIOT-OS/RIOT/cpu/stm32/include/clk/cfg_clock_common_lx_u5_wx.h \
  /home/paul/github/RIOT-OS/RIOT/drivers/include/periph/gpio.h \
  /home/paul/github/campusiot/RIOT-wyres/boards/wyres-base/include/periph_conf.h
-/home/paul/github/campusiot/RIOT-wyres/tests/driver_sx127x/bin/wyres-base/riotbuild/riotbuild.h:
+/home/paul/github/Listener/bin/wyres-base/riotbuild/riotbuild.h:
 /home/paul/github/campusiot/RIOT-wyres/boards/wyres-base/include/board.h:
 /usr/lib/gcc/arm-none-eabi/13.2.1/include/stdint.h:
 /home/paul/github/RIOT-OS/RIOT/cpu/cortexm_common/include/cpu.h:

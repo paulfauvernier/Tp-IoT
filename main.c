@@ -52,12 +52,14 @@
 static char stack[SX127X_STACKSIZE];
 static kernel_pid_t _recv_pid;
 
-static char message[32];
+static char message[51];
 static sx127x_t sx127x;
+
+static int my_id = 15;
 
 int lora_setup_cmd(int argc, char **argv)
 {
-
+    
     if (argc < 4) {
         puts("usage: setup "
              "<bandwidth (125, 250, 500)> "
@@ -65,7 +67,7 @@ int lora_setup_cmd(int argc, char **argv)
              "<code rate (5..8)>");
         return -1;
     }
-
+    
     /* Check bandwidth value */
     int bw = atoi(argv[1]);
     uint8_t lora_bw;
@@ -120,7 +122,7 @@ int lora_setup_cmd(int argc, char **argv)
                         &lora_cr, sizeof(lora_cr));
 
     puts("[Info] setup: configuration set with success");
-
+    printf("BW: %d, sf: %d, CR %d",bw,lora_sf,cr);
     return 0;
 }
 
@@ -481,17 +483,20 @@ static void _event_cb(netdev_t *dev, netdev_event_t event)
             len = dev->driver->recv(dev, NULL, 0, 0);
             dev->driver->recv(dev, message, len, &packet_info);
             
-            int size = len;
-
-            printf(
-                "{Payload: ");
-            for (int i=0;i<size;i++)
-                {printf("%X",message[i]);}
-            printf(
-                " (%d bytes), RSSI: %i, SNR: %i, TOA: %" PRIu32 "}\n",
-                (int)len,
-                packet_info.rssi, (int)packet_info.snr,
-                sx127x_get_time_on_air((const sx127x_t *)dev, len));
+            int id_em = message[0];
+            int id_re = message[1];
+            if (id_re == my_id){
+                printf("Message de %d \n",id_em);
+                //int type_message = message[5];
+                int len_message = message[6];
+                for (int i=0;i<len_message;i++){
+                    printf("%X", message[i+7]);
+                }
+                printf("\n");
+            }
+            else{
+                printf("Message reçu mais pas pour moi :c\n");
+            }   
             break;
 
         case NETDEV_EVENT_TX_COMPLETE:
@@ -565,6 +570,37 @@ int init_sx1272_cmd(int argc, char **argv)
 	    }
         puts("5");
 
+        /* auto setup */
+
+        long int chan = 869000000;
+        netdev->driver->set(netdev, NETOPT_CHANNEL_FREQUENCY, &chan,
+                            sizeof(chan));
+
+        uint8_t lora_bw = 125;
+        int lora_sf = 11;
+        int cr = 8;
+        uint8_t lora_cr = (uint8_t)(cr - 4);
+        
+        sx127x_set_bandwidth(&sx127x,lora_bw);
+
+        netdev->driver->set(netdev, NETOPT_SPREADING_FACTOR,
+                            &lora_sf, sizeof(lora_sf));
+        netdev->driver->set(netdev, NETOPT_CODING_RATE,
+                            &lora_cr, sizeof(lora_cr));
+        puts("[Info] setup: configuration set with success");
+
+        uint8_t syncword;
+        syncword = fmt_hex_byte("17");
+
+        netdev->driver->set(netdev, NETOPT_SYNCWORD, &syncword,
+                            sizeof(syncword));
+
+        printf("preamble:%d\n",sx127x_get_preamble_length(&sx127x));
+        printf("channel:%ld\n",sx127x_get_channel(&sx127x));
+        printf("sf:%d\n",sx127x_get_spreading_factor(&sx127x));
+        printf("bw:%d\n",sx127x_get_bandwidth(&sx127x));
+        printf("cr:%d\n",sx127x_get_coding_rate(&sx127x));
+        printf("syncword:%d\n",sx127x_get_syncword(&sx127x));
         return 0;
 }
 
