@@ -241,17 +241,29 @@ int register_cmd(int argc, char **argv)
 
 int send_cmd(int argc, char **argv)
 {
-    if (argc <= 1) {
+    if (argc <= 3) {
         puts("usage: send <payload>");
         return -1;
     }
-
-    printf("sending \"%s\" payload (%u bytes)\n",
-           argv[1], (unsigned)strlen(argv[1]) + 1);
+    /* | sender id | receiver id | nb saut | nb sauts max | type message | taille payload | payload | */
+    char message[51];
+    message[0] = my_id;
+    message[1] = atoi(argv[1]); /*receiver id*/
+    message[2] = 0 ; /* nb saut */
+    message[3] = atoi(argv[2]);
+    message[4] = 0;
+    message[5] = strlen(argv[3]);
+    memcpy(message+6, argv[3], sizeof(message) - 6);
+    printf("sending \t");
+    for (int i=0;i<51;i++){
+        printf("%d",message[i]);
+    }
+    printf("\n");
+    
 
     iolist_t iolist = {
-        .iol_base = argv[1],
-        .iol_len = (strlen(argv[1]) + 1)
+        .iol_base = message,
+        .iol_len = (strlen(argv[3]) + 6)
     };
 
     netdev_t *netdev = &sx127x.netdev;
@@ -488,12 +500,18 @@ static void _event_cb(netdev_t *dev, netdev_event_t event)
             int id_re = message[1];
             if (id_re == my_id){
                 printf("Message de %d \n",id_em);
-                //int type_message = message[4];
+                /* | sender id | receiver id | nb saut | nb sauts max | type message | taille payload | payload | */
+                //uint8_t type_message = message[4];
                 uint8_t len_message = message[5];
                 for (int i =0;i<len_message;i++){
                     printf("%c", (uint8_t) message[i+6]);
                 }
-                printf("\n");
+                printf("\t saut n° %d sur %d\n", message[2],message[3]);
+                printf(
+                    " (%d bytes), RSSI: %i, SNR: %i, TOA: %" PRIu32 "}\n",
+                    (int)len,
+                    packet_info.rssi, (int)packet_info.snr,
+                    sx127x_get_time_on_air((const sx127x_t *)dev, len));
             }
             else{
                 printf("Message reçu mais pas pour moi\n");
@@ -625,6 +643,7 @@ static const shell_command_t shell_commands[] = {
     { "register", "Get/Set value(s) of registers of sx127x", register_cmd },
     { "send",     "Send raw payload string",                 send_cmd },
     { "listen",   "Start raw payload listener",              listen_cmd },
+    { "repeat",   "Repeat mide",                             reapeat_cmd},
     { "reset",    "Reset the sx127x device",                 reset_cmd },
     { NULL, NULL, NULL }
 };
