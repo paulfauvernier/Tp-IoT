@@ -5,7 +5,7 @@ APPLICATION = listener
 RIOTBASE ?= ${HOME}/github/RIOT-OS/RIOT
 
 # Path to my boards
-EXTERNAL_BOARD_DIRS ?= ../../boards
+EXTERNAL_BOARD_DIRS ?= ${HOME}/github/campusiot/RIOT-wyres/boards
 # If no BOARD is found in the environment, use this default:
 BOARD ?= wyres-base
 
