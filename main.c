@@ -57,6 +57,7 @@ static char message[51];
 static sx127x_t sx127x;
 
 static int my_id = 15;
+static int repeat_mode = 0;
 
 int lora_setup_cmd(int argc, char **argv)
 {
@@ -245,6 +246,7 @@ int send_cmd(int argc, char **argv)
         puts("usage: send <payload>");
         return -1;
     }
+    repeat_mode = 0;
     /* | sender id | receiver id | nb saut | nb sauts max | type message | taille payload | payload | */
     char message[51];
     message[0] = my_id;
@@ -279,7 +281,7 @@ int listen_cmd(int argc, char **argv)
 {
     (void)argc;
     (void)argv;
-
+    repeat_mode = 0;
     netdev_t *netdev = &sx127x.netdev;
     /* Switch to continuous listen mode */
     const netopt_enable_t single = false;
@@ -297,6 +299,33 @@ int listen_cmd(int argc, char **argv)
     printf("Listen mode set\n");
 
     return 0;
+}
+int listen_rep_cmd(int argc, char **argv)
+{
+    (void)argc;
+    (void)argv;
+    netdev_t *netdev = &sx127x.netdev;
+    /* Switch to continuous listen mode */
+    const netopt_enable_t single = false;
+
+    netdev->driver->set(netdev, NETOPT_SINGLE_RECEIVE, &single, sizeof(single));
+    const uint32_t timeout = 0;
+
+    netdev->driver->set(netdev, NETOPT_RX_TIMEOUT, &timeout, sizeof(timeout));
+
+    /* Switch to RX state */
+    netopt_state_t state = NETOPT_STATE_RX;
+
+    netdev->driver->set(netdev, NETOPT_STATE, &state, sizeof(state));
+
+    return 0;
+}
+int repeat_cmd(int argc, char **argv){
+
+    printf("Repeat mode enable\n");
+    repeat_mode = 1;
+    listen_rep_cmd(argc,argv);
+    return 1;
 }
 
 int syncword_cmd(int argc, char **argv)
@@ -485,58 +514,127 @@ static void _event_cb(netdev_t *dev, netdev_event_t event)
         }
     }
     else {
-        size_t len;
-        netdev_lora_rx_info_t packet_info;
-        switch (event) {
-        case NETDEV_EVENT_RX_STARTED:
-            puts("Data reception started");
-            break;
+        // Mode listen
+        if(repeat_mode == 0){
+            size_t len;
+            netdev_lora_rx_info_t packet_info;
+            switch (event) {
+            case NETDEV_EVENT_RX_STARTED:
+                puts("Data reception started");
+                break;
 
-        case NETDEV_EVENT_RX_COMPLETE:
-            len = dev->driver->recv(dev, NULL, 0, 0);
-            dev->driver->recv(dev, message, len, &packet_info);
-            
-            int id_em = message[0];
-            int id_re = message[1];
-            if (id_re == my_id){
-                printf("Message de %d \n",id_em);
-                /* | sender id | receiver id | nb saut | nb sauts max | type message | taille payload | payload | */
-                //uint8_t type_message = message[4];
-                uint8_t len_message = message[5];
-                for (int i =0;i<len_message;i++){
-                    printf("%c", (uint8_t) message[i+6]);
+            case NETDEV_EVENT_RX_COMPLETE:
+                len = dev->driver->recv(dev, NULL, 0, 0);
+                dev->driver->recv(dev, message, len, &packet_info);
+                
+                int id_em = message[0];
+                int id_re = message[1];
+                if (id_re == my_id){
+                    printf("Message de %d \n",id_em);
+                    /* | sender id | receiver id | nb saut | nb sauts max | type message | taille payload | payload | */
+                    //uint8_t type_message = message[4];
+                    uint8_t len_message = message[5];
+                    for (int i =0;i<len_message;i++){
+                        printf("%c", (uint8_t) message[i+6]);
+                    }
+                    printf("\t saut n° %d sur %d\n", message[2],message[3]);
+                    printf(
+                        " (%d bytes), RSSI: %i, SNR: %i, TOA: %" PRIu32 "}\n",
+                        (int)len,
+                        packet_info.rssi, (int)packet_info.snr,
+                        sx127x_get_time_on_air((const sx127x_t *)dev, len));
                 }
-                printf("\t saut n° %d sur %d\n", message[2],message[3]);
-                printf(
-                    " (%d bytes), RSSI: %i, SNR: %i, TOA: %" PRIu32 "}\n",
-                    (int)len,
-                    packet_info.rssi, (int)packet_info.snr,
-                    sx127x_get_time_on_air((const sx127x_t *)dev, len));
+                else{
+                    printf("Message reçu mais pas pour moi\n");
+                    printf("Message pour %d\n",id_re);
+                }   
+                break;
+
+            case NETDEV_EVENT_TX_COMPLETE:
+                sx127x_set_sleep(&sx127x);
+                puts("Transmission completed");
+                break;
+
+            case NETDEV_EVENT_CAD_DONE:
+                break;
+
+            case NETDEV_EVENT_TX_TIMEOUT:
+                sx127x_set_sleep(&sx127x);
+                break;
+
+            default:
+                printf("Unexpected netdev event received: %d\n", event);
+                break;
             }
-            else{
-                printf("Message reçu mais pas pour moi\n");
-                printf("Message pour %d\n",id_re);
-            }   
-            break;
+        }
+        else{
+            /* Mode repeat */
+            size_t len;
+            netdev_lora_rx_info_t packet_info;
+            switch (event) {    
+            case NETDEV_EVENT_RX_STARTED:
+                puts("Data reception started\n");
+                break;
 
-        case NETDEV_EVENT_TX_COMPLETE:
-            sx127x_set_sleep(&sx127x);
-            puts("Transmission completed");
-            break;
+            case NETDEV_EVENT_RX_COMPLETE:
+                len = dev->driver->recv(dev, NULL, 0, 0);
+                dev->driver->recv(dev, message, len, &packet_info);
+                /* | sender id | receiver id | nb saut | nb sauts max | type message | taille payload | payload | */
+                if(message[2]<message[3]){
+                    printf("Message reçu\n");
+                    printf("Message de %d pour %d\n",message[0],message[1]);
+                    printf("saut n°%d sur %d\n",message[2],message[3]);
 
-        case NETDEV_EVENT_CAD_DONE:
-            break;
+                    char message_envoi[51];
+                    message_envoi[0] = message[0];
+                    message_envoi[1] = message[1]; /*receiver id*/
+                    message_envoi[2] = message[2] + 1 ; /* nb saut */
+                    message_envoi[3] = message[3];
+                    message_envoi[4] = message[4];
+                    message_envoi[5] = message[5];
+                    memcpy(message_envoi+6, message+6, sizeof(message) - 6);
+                    for (int i=0;i<message[5];i++){
+                        printf("%c",message_envoi[i+6]);
+                    }
+                    
+                    netdev_t *netdev = &sx127x.netdev;
 
-        case NETDEV_EVENT_TX_TIMEOUT:
-            sx127x_set_sleep(&sx127x);
-            break;
+                    iolist_t iolist = {
+                        .iol_base = message_envoi,
+                        .iol_len = message[5] +6
+                    };
+                    if (netdev->driver->send(netdev, &iolist) == -ENOTSUP) {
+                        puts("Cannot send: radio is still transmitting");
+                    }
+                    printf("\n Message envoyé\n");
+                }
+                else{
+                    printf("Nombre saut max\n");
+                }
+                break;
 
-        default:
-            printf("Unexpected netdev event received: %d\n", event);
-            break;
+            case NETDEV_EVENT_TX_COMPLETE:
+                sx127x_set_sleep(&sx127x);
+                puts("Transmission completed");
+                break;
+
+            case NETDEV_EVENT_CAD_DONE:
+                break;
+
+            case NETDEV_EVENT_TX_TIMEOUT:
+                sx127x_set_sleep(&sx127x);
+                break;
+
+            default:
+                printf("Unexpected netdev event received: %d\n", event);
+                break;
+            }
+            char* t = "banane";
+            repeat_mode = repeat_cmd(1,&t);
         }
     }
 }
+
 
 void *_recv_thread(void *arg)
 {
@@ -643,7 +741,7 @@ static const shell_command_t shell_commands[] = {
     { "register", "Get/Set value(s) of registers of sx127x", register_cmd },
     { "send",     "Send raw payload string",                 send_cmd },
     { "listen",   "Start raw payload listener",              listen_cmd },
-    { "repeat",   "Repeat mide",                             reapeat_cmd},
+    { "repeat",   "Repeat mide",                             repeat_cmd},
     { "reset",    "Reset the sx127x device",                 reset_cmd },
     { NULL, NULL, NULL }
 };
