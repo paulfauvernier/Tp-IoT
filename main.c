@@ -53,6 +53,7 @@ static char stack[SX127X_STACKSIZE];
 static kernel_pid_t _recv_pid;
 
 static char message[51];
+//static char payload[51];
 static sx127x_t sx127x;
 
 static int my_id = 15;
@@ -487,15 +488,16 @@ static void _event_cb(netdev_t *dev, netdev_event_t event)
             int id_re = message[1];
             if (id_re == my_id){
                 printf("Message de %d \n",id_em);
-                //int type_message = message[5];
-                int len_message = message[6];
-                for (int i=0;i<len_message;i++){
-                    printf("%X", message[i+7]);
+                //int type_message = message[4];
+                uint8_t len_message = message[5];
+                for (int i =0;i<len_message;i++){
+                    printf("%c", (uint8_t) message[i+6]);
                 }
                 printf("\n");
             }
             else{
-                printf("Message reçu mais pas pour moi :c\n");
+                printf("Message reçu mais pas pour moi\n");
+                printf("Message pour %d\n",id_re);
             }   
             break;
 
@@ -576,13 +578,13 @@ int init_sx1272_cmd(int argc, char **argv)
         netdev->driver->set(netdev, NETOPT_CHANNEL_FREQUENCY, &chan,
                             sizeof(chan));
 
-        uint8_t lora_bw = 125;
+        uint8_t lora_bw = LORA_BW_125_KHZ;
         int lora_sf = 11;
         int cr = 8;
         uint8_t lora_cr = (uint8_t)(cr - 4);
         
-        sx127x_set_bandwidth(&sx127x,lora_bw);
-
+        netdev->driver->set(netdev, NETOPT_BANDWIDTH,
+                        &lora_bw, sizeof(lora_bw));
         netdev->driver->set(netdev, NETOPT_SPREADING_FACTOR,
                             &lora_sf, sizeof(lora_sf));
         netdev->driver->set(netdev, NETOPT_CODING_RATE,
